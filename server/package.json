@@ -1,0 +1,14 @@
+{
+  "name": "ws-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.12.36",
+    "redis": "^5.3.1",
+    "uuid": "^9.0.0",
+    "ws": "^8.17.0"
+  }
+}
