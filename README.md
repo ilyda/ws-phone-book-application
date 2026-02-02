@@ -122,17 +122,6 @@ UI improvements
 
 Unit tests
 
-User permissions
-
-📥 Getting the Project
-Option 1 – Clone (Recommended)
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-
-Option 2 – Download ZIP
-
-Click Code → Download ZIP, extract, and open in VS Code.
-
 ✅ Usage Flow
 
 Start Redis
