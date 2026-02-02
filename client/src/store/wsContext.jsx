@@ -30,14 +30,12 @@ export const WSProvider = ({ children }) => {
  
         case "LOGIN_SUCCESS":
           { setUsername(msg.username);
-            console.log(msg.username)
           setLoginError(null);
           let message=msg.username;
           localStorage.setItem("username",message)
           navigate("/");
           break; }
           case "USERS_LIST":
-            console.log(msg)
           setList(msg.payload);
           break;
           case "DELETE_USER":

@@ -6,11 +6,11 @@ import { parsePhoneNumberFromString } from "libphonenumber-js";
 const server = http.createServer();
 const wsServer = new WebSocketServer({ server });
 const PORT = 8000;
-const connections = {}; // uuid -> ws
+const connections = {};
 const redis = createClient({ url: "redis://127.0.0.1:1453" });
 await redis.connect();
 async function sendUserList(ws,username) {
-  const name = ws.username || username; // artık ws’den alıyoruz
+  const name = ws.username || username;
 
   if (!name) return;
 
@@ -26,7 +26,7 @@ function formatPhone(phone) {
     throw new Error("Invalid phone number");
   }
 
-  return phoneNumber.number; // E.164 format
+  return phoneNumber.number;
 }
 
 wsServer.on("connection", (ws) => {

@@ -1,5 +1,5 @@
 import React, { useState, useContext } from "react";
-import { WSContext } from "../store/wsContext"; // WSProvider context
+import { WSContext } from "../store/wsContext";
 
 const Login = () => {
   const { login, wsReady, loginError } = useContext(WSContext);

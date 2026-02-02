@@ -7,8 +7,6 @@ export function PhoneBook() {
   const { username, ws, list ,submitHandler} = useContext(WSContext);
   const [editingUser, setEditingUser] = useState(null);
 
-console.log(username)
-
   const handleFormSubmit = (data) => {
     if (!ws) return alert("WebSocket bağlanıyor, lütfen bekleyin...");
     
